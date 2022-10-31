@@ -32,22 +32,17 @@ Eine Anleitung dafür kann unter https://docs.github.com/en/authentication/conne
 {.is-info}
 
 ```sh
-git clone git@github.com:thm-mni-ii/feedbacksystem.git
-cd feedbacksystem
+git clone git@github.com:thm-mnd-ii/eWiLL.git
+cd eWiLL
 docker compose up -d --build
 ```
 
 #### Windows
 ```ps
-git clone git@github.com:thm-mni-ii/feedbacksystem.git
-cd feedbacksystem
+git clone git@github.com:thm-mnd-ii/eWiLL.git
+cd eWiLL
 docker compose up -d --build
 ```
-
-# Entwickler spezifisches Setup
-
-Falls am Frontend entwickelt werden soll die [hier](/fbs/run-frontend) beschriebenen Schritten folgen.
-
 # Party :tada:
 
 > Es kann einen Moment dauern bis das Feedbackssystem bereit ist.
@@ -57,3 +52,26 @@ Das Feedbacksystem ist nun unter https://localhost erreichbar.
 Name/Passwort
 **Admin**: Admin/Admin
 **User**: User/User
+
+# Entwickler spezifisches Setup (Frontend)
+
+## Benötigte Software
+
+Zur Frontend Entwicklung wird folgende Software Benötigt:
+
+- node 
+- npm
+
+## Installation
+
+```sh
+cd modules/fbs-core/web
+npm i
+```
+
+## Starten
+
+```sh
+cd modules/fbs-core/web
+npm run start
+```

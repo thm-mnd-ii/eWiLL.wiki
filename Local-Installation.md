@@ -1,8 +1,8 @@
 # Benötigte Software
 
 Zur Entwicklung des Feedbacksystem wird folgende Software benötigt:
-* Java (Version 11 - https://openjdk.org/projects/jdk/11/)
 * Docker (https://docs.docker.com/engine/install/)
+* Node (https://nodejs.org/en/)
 * Git (https://git-scm.com/)
 
 
@@ -25,7 +25,7 @@ Es muss ein SSH-Schlüssel bei Github hinterlegt werden.
 Eine Anleitung dafür kann unter https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account gefunden werden.
 
 # Installation
-
+### Backend
 #### Linux/Mac
 
 > Damit `docker-compose` ohne Root-Rechte funktioniert muss der ausführende Nutzer in der `docker` Gruppe sein. Dies kann mit `sudo gpasswd -a $(whoami) docker` erreicht werden.
@@ -40,38 +40,32 @@ docker compose up -d --build
 #### Windows
 ```ps
 git clone git@github.com:thm-mnd-ii/eWiLL.git
-cd eWiLL
+cd eWiLL\eWiLL_backend
 docker compose up -d --build
 ```
-# Party :tada:
 
-> Es kann einen Moment dauern bis das Feedbackssystem bereit ist.
-
-Das Feedbacksystem ist nun unter https://localhost erreichbar.
-
-Name/Passwort
-**Admin**: Admin/Admin
-**User**: User/User
-
-# Entwickler spezifisches Setup (Frontend)
-
-## Benötigte Software
-
-Zur Frontend Entwicklung wird folgende Software Benötigt:
-
-- node 
-- npm
-
-## Installation
+### Frontend
+#### Installation der Pakete
 
 ```sh
-cd modules/fbs-core/web
+cd eWiLL\eWiLL_frontend
 npm i
 ```
 
-## Starten
+#### Starten
 
 ```sh
 cd modules/fbs-core/web
 npm run start
 ```
+
+# Party :tada:
+
+> Es kann einen Moment dauern bis das System bereit ist.
+> http://localhost:8085/login
+
+Name/Passwort
+**Admin**: Admin/Admin
+**User**: User/User
+
+

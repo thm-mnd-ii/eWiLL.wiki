@@ -64,6 +64,8 @@ npm run start
 > Es kann einen Moment dauern bis das System bereit ist.
 > http://localhost:8085/login
 
+`Die Nutzer müssen zunächst in der PostgreSQL Datenbank erstellt werden.`
+
 Name/Passwort
 
 **Admin**: Admin/Admin

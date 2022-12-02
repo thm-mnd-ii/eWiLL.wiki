@@ -55,7 +55,7 @@ npm i
 #### Starten
 
 ```sh
-cd modules/fbs-core/web
+cd eWiLL\eWiLL_frontend
 npm run start
 ```
 

@@ -34,14 +34,14 @@ Eine Anleitung dafür kann unter https://docs.github.com/en/authentication/conne
 ```sh
 git clone git@github.com:thm-mnd-ii/eWiLL.git
 cd eWiLL \eWiLL_backend
-docker compose up -d --build
+docker-compose up -d --build
 ```
 
 #### Windows
 ```ps
 git clone git@github.com:thm-mnd-ii/eWiLL.git
 cd eWiLL\eWiLL_backend
-docker compose up -d --build
+docker-compose up -d --build
 ```
 
 ### Frontend

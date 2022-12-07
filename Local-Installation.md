@@ -33,7 +33,7 @@ Eine Anleitung dafür kann unter https://docs.github.com/en/authentication/conne
 
 ```sh
 git clone git@github.com:thm-mnd-ii/eWiLL.git
-cd eWiLL \eWiLL_backend
+cd eWiLL\eWiLL_backend
 docker-compose up -d --build
 ```
 
@@ -56,7 +56,7 @@ npm i
 
 ```sh
 cd eWiLL\eWiLL_frontend
-npm run start
+npm run dev
 ```
 
 # Party :tada:
